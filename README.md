@@ -17,6 +17,11 @@
 
 </div>
 
+> **🟢 公测招募中。** EvoLink 与 Docker-Link 正在征集试用与 BUG 反馈。
+> **7 天专业版试用码**（激活后起算，每人一张）：在 [GitHub Issue](https://github.com/lichangzhou/EvoLink-CN/issues/new) 或
+> [官网反馈板](https://www.7359577.xyz/feedback/) 留一句「要测哪个 + 你的 NAS 环境」，我私发给你。
+> 测试 QQ 群：**1127739303**（领取与交流）。发现问题直接 [提交 BUG](https://github.com/lichangzhou/EvoLink-CN/issues/new?template=bug_report.yml)，每条都会回复。
+
 ---
 
 EvoLink 把网盘里的资源变成一份干净、去重、可直接播放的 `.strm` 媒体库，
@@ -279,8 +284,8 @@ Docker-Link（跑起来） → EvoLink（理清楚） → Playable（看下去�
 
 | 渠道 | 联系方式 |
 |---|---|
-| 邮箱 | `1543079796@qq.com` |
-| QQ | `1543079796` |
+| 邮箱 | `lichangzhou@vip.qq.com` |
+| QQ 群（公测） | `1127739303` |
 
 ⚠️ **切勿把 cookie、API key、`data/config.json` 或 `.strm` 内容贴进 issue**，请先脱敏。
 
